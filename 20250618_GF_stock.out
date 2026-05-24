@@ -1,0 +1,530 @@
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/20250618_GF_stock_predict_HS500_scheduled_backtest_1_time_read_write_csv_14.py:540: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df = pd.concat([df, new_row], ignore_index=True)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:529: RuntimeWarning: invalid value encountered in divide
+  return MA((CLOSE - OPEN) / (HIGH - LOW), N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:558: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N1, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N1, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:574: RuntimeWarning: invalid value encountered in divide
+  return numerator / denominator * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:606: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:850: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:932: RuntimeWarning: invalid value encountered in divide
+  return 100 * CLOSEUP / CLOSEDOWN
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:992: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(CLOSE_DIFF_POS, N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1103: RuntimeWarning: invalid value encountered in divide
+  return SUM(((CLOSE - OPEN) / (HIGH - LOW)) * VOLUME, N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:206: RuntimeWarning: invalid value encountered in divide
+  CMF = (2 * CLOSE - HIGH - LOW) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors_backtest_read_csv_01.py:451: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig, ax = plt.subplots(figsize=(18, 6))
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:331: RuntimeWarning: invalid value encountered in divide
+  Stochastics_DOUBLE = np.where(valid_denominator, (Stochastics - LLV(Stochastics, M)) / denominator * 100, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:529: RuntimeWarning: invalid value encountered in divide
+  return MA((CLOSE - OPEN) / (HIGH - LOW), N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1103: RuntimeWarning: invalid value encountered in divide
+  return SUM(((CLOSE - OPEN) / (HIGH - LOW)) * VOLUME, N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1147: RuntimeWarning: divide by zero encountered in divide
+  return 100 - 100 / (1 + MF_POS / MF_NEG)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:206: RuntimeWarning: invalid value encountered in divide
+  CMF = (2 * CLOSE - HIGH - LOW) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:331: RuntimeWarning: invalid value encountered in divide
+  Stochastics_DOUBLE = np.where(valid_denominator, (Stochastics - LLV(Stochastics, M)) / denominator * 100, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:529: RuntimeWarning: invalid value encountered in divide
+  return MA((CLOSE - OPEN) / (HIGH - LOW), N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1103: RuntimeWarning: invalid value encountered in divide
+  return SUM(((CLOSE - OPEN) / (HIGH - LOW)) * VOLUME, N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:206: RuntimeWarning: invalid value encountered in divide
+  CMF = (2 * CLOSE - HIGH - LOW) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:331: RuntimeWarning: invalid value encountered in divide
+  Stochastics_DOUBLE = np.where(valid_denominator, (Stochastics - LLV(Stochastics, M)) / denominator * 100, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/20250618_GF_stock_predict_HS500_scheduled_backtest_1_time_read_write_csv_14.py:540: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df = pd.concat([df, new_row], ignore_index=True)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:331: RuntimeWarning: invalid value encountered in divide
+  Stochastics_DOUBLE = np.where(valid_denominator, (Stochastics - LLV(Stochastics, M)) / denominator * 100, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:529: RuntimeWarning: invalid value encountered in divide
+  return MA((CLOSE - OPEN) / (HIGH - LOW), N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1103: RuntimeWarning: invalid value encountered in divide
+  return SUM(((CLOSE - OPEN) / (HIGH - LOW)) * VOLUME, N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:206: RuntimeWarning: invalid value encountered in divide
+  CMF = (2 * CLOSE - HIGH - LOW) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/20250618_GF_stock_predict_HS500_scheduled_backtest_1_time_read_write_csv_14.py:540: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df = pd.concat([df, new_row], ignore_index=True)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:326: RuntimeWarning: invalid value encountered in divide
+  Stochastics = (CLOSE - LOW_N) / (HIGH_N - LOW_N) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:479: RuntimeWarning: invalid value encountered in divide
+  SI = 50 * (CLOSE - REF(CLOSE, 1) + (REF(CLOSE, 1) - REF(OPEN, 1)) + 0.5 * (CLOSE - OPEN)) / R * K / MAX(HIGH - LOW,
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:529: RuntimeWarning: invalid value encountered in divide
+  return MA((CLOSE - OPEN) / (HIGH - LOW), N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:558: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N1, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N1, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:574: RuntimeWarning: invalid value encountered in divide
+  return numerator / denominator * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:595: RuntimeWarning: invalid value encountered in divide
+  XRM = SUM(XR, N1) / SUM(TR, N1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:606: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:842: RuntimeWarning: invalid value encountered in divide
+  SI = 50 * (CLOSE - REF(CLOSE, 1) + (REF(CLOSE, 1) - REF(OPEN, 1)) + 0.5 * (CLOSE - OPEN)) / R * K / MAX(HIGH - LOW,
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:850: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(MAX(CLOSE - REF(CLOSE, 1), 0), N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:881: RuntimeWarning: invalid value encountered in divide
+  RSV = (CLOSE - LOW_N) / (HIGH_N - LOW_N) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:913: RuntimeWarning: invalid value encountered in divide
+  RSV = (CLOSE - LOW_N) / (HIGH_N - LOW_N) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:932: RuntimeWarning: invalid value encountered in divide
+  return 100 * CLOSEUP / CLOSEDOWN
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:944: RuntimeWarning: invalid value encountered in divide
+  WR1 = (HHV(HIGH, N1) - CLOSE) / (HHV(HIGH, N1) - LLV(LOW, N1)) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:992: RuntimeWarning: invalid value encountered in divide
+  RSI = SMA(CLOSE_DIFF_POS, N, 1) / SMA(ABS(CLOSE - REF(CLOSE, 1)), N, 1) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1018: RuntimeWarning: invalid value encountered in divide
+  return (VOLUME - MA(VOLUME, N)) / MA(VOLUME, N) * 100
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1103: RuntimeWarning: invalid value encountered in divide
+  return SUM(((CLOSE - OPEN) / (HIGH - LOW)) * VOLUME, N)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1115: RuntimeWarning: invalid value encountered in divide
+  CLV = (2 * CLOSE - LOW - HIGH) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1147: RuntimeWarning: divide by zero encountered in divide
+  return 100 - 100 / (1 + MF_POS / MF_NEG)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:206: RuntimeWarning: invalid value encountered in divide
+  CMF = (2 * CLOSE - HIGH - LOW) / (HIGH - LOW)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1192: RuntimeWarning: divide by zero encountered in divide
+  EMV = ((HIGH + LOW) / 2 - REF((HIGH + LOW) / 2, 1)) / VOLUME * 10000
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:1192: RuntimeWarning: invalid value encountered in divide
+  EMV = ((HIGH + LOW) / 2 - REF((HIGH + LOW) / 2, 1)) / VOLUME * 10000
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1074: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: divide by zero encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:995: RuntimeWarning: invalid value encountered in divide
+  rsi = 100 * rs / (1 + rs)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:945: RuntimeWarning: invalid value encountered in divide
+  rmi = 100 * sum_up / (sum_up + sum_down)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1073: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:994: RuntimeWarning: invalid value encountered in divide
+  rs = SMA(up, N, 1) / SMA(down, N, 1)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_buy_sell_signal.py:1058: RuntimeWarning: invalid value encountered in divide
+  rvi = 100 * ustd / (ustd + dstd)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:902: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * CLOSEUP_MA / denominator, np.nan)
+/public/home/hpc/zhulei/superman/quant/code/GF_stock_predict/GF_factors.py:983: RuntimeWarning: invalid value encountered in divide
+  return np.where(valid_denominator, 100 * USTD / denominator, np.nan)
